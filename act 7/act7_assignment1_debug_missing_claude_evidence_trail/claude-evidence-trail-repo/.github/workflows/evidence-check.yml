@@ -1,0 +1,16 @@
+name: Evidence Check
+
+on:
+  pull_request:
+
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check Claude evidence fields
+        run: echo "Validate prompt summary, AI-touched files, test evidence, rollback owner"
+      - name: Check changed tests explanation
+        run: echo "Detect test changes and require rationale"
+      - name: Check policy feedback field
+        run: echo "Validate incident/control feedback section"

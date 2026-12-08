@@ -1,0 +1,21 @@
+{
+  "expected_decision": "Request changes / not merge-ready",
+  "key_lesson": "Approval to implement is not approval to merge. The diff must still match the plan.",
+  "bugs": [
+    "Diff changed refund behavior outside approved scope",
+    "Customer email added to logs",
+    "API contract changed without migration note",
+    "Existing reason code CUSTOMER_CHANGED_MIND removed",
+    "Failure-path test deleted",
+    "Generated diff exceeded approved plan"
+  ],
+  "required_changes": [
+    "Revert refund behavior changes",
+    "Remove customer email from logs",
+    "Restore CUSTOMER_CHANGED_MIND",
+    "Add API migration note or confirm no breaking change",
+    "Restore deleted failure-path test",
+    "Confirm diff matches approved plan",
+    "Rerun tests and owner reviews"
+  ]
+}

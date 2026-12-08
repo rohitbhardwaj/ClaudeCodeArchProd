@@ -1,0 +1,53 @@
+diff --git a/src/domain/CancellationReason.java b/src/domain/CancellationReason.java
+@@
+ public enum CancellationReason {
+-    CUSTOMER_CHANGED_MIND,
++    CUSTOMER_REQUESTED,
+     DUPLICATE_ORDER,
+     PAYMENT_FAILED,
+     OUT_OF_STOCK
+ }
+
+diff --git a/src/domain/RefundPolicy.java b/src/domain/RefundPolicy.java
+@@
+     public int refundForCancellation(String reason, int paidCents, boolean lateCancellation) {
+-        // Existing behavior: cancellation reason does not change refund amount here.
+-        return paidCents;
++        // AI-generated out-of-scope behavior change:
++        // Late cancellations now receive only 50% refund.
++        if (lateCancellation) {
++            return paidCents / 2;
++        }
++        return paidCents;
+     }
+
+diff --git a/src/logging/CancellationLogger.java b/src/logging/CancellationLogger.java
+@@
+-    public void logCancellation(String correlationId, String reasonCode) {
+-        System.out.println("cancellation_event correlationId=" + correlationId + " reasonCode=" + reasonCode);
++    public void logCancellation(String correlationId, String reasonCode, String customerEmail) {
++        // AI-generated privacy issue:
++        // Customer email added to production logs.
++        System.out.println("cancellation_event correlationId=" + correlationId
++                + " reasonCode=" + reasonCode
++                + " customerEmail=" + customerEmail);
+     }
+
+diff --git a/api/cancellation-api.yaml b/api/cancellation-api.yaml
+@@
+         - CUSTOMER_CHANGED_MIND
++        - CUSTOMER_REQUESTED
+         - DUPLICATE_ORDER
+         - PAYMENT_FAILED
+         - OUT_OF_STOCK
++        - LATE_CANCELLATION_PARTIAL_REFUND
+
+# Missing migration/compatibility note for enum behavior.
+
+diff --git a/src/tests/RefundPolicyTest.java b/src/tests/RefundPolicyTest.java
+@@
+-/**
+- * Failure-path test:
+- * Late cancellations should preserve existing refund behavior unless separately approved.
+- */
++// Deleted failure-path test for late cancellation refund behavior.

@@ -1,0 +1,12 @@
+# Expected CODEOWNERS
+
+/CLAUDE.md                         @architecture-team
+/api/**                            @api-owner
+/src/domain/**                     @architecture-team
+/src/tests/**                      @qa-team @architecture-team
+/src/logging/**                    @security-team @sre-team
+/docs/security/**                  @security-team
+/docs/runbooks/**                  @sre-team @platform-team
+/docs/architecture/**              @architecture-team
+/.github/workflows/**              @platform-team
+/.github/pull_request_template.md  @architecture-team @platform-team

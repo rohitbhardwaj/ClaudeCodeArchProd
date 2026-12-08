@@ -1,0 +1,14 @@
+name: CI
+
+on:
+  pull_request:
+
+jobs:
+  checkout-cancellation-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run cancellation tests
+        run: echo "Run web, mobile, batch, policy, refund tests"
+      - name: Architecture boundary check
+        run: echo "Check controllers do not contain business rules"

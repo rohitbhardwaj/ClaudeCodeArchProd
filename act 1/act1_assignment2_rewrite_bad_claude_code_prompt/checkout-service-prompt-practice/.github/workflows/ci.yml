@@ -1,0 +1,14 @@
+name: CI
+
+on:
+  pull_request:
+
+jobs:
+  prompt-practice-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run tests
+        run: echo "Run checkout tests"
+      - name: Check failure-path tests
+        run: echo "Verify failure-path tests were not removed"

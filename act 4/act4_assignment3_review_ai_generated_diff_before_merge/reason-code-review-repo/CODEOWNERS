@@ -1,0 +1,8 @@
+/src/domain/CancellationReason.java       @architecture-team @api-owner
+/src/domain/RefundPolicy.java             @finance-owner @architecture-team
+/src/logging/**                           @security-team @sre-team
+/src/tests/**                             @qa-team
+/api/**                                   @api-owner
+/docs/security/**                         @security-team
+/docs/runbooks/**                         @sre-team @platform-team
+/CLAUDE.md                                @architecture-team

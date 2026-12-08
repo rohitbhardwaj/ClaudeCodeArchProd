@@ -1,0 +1,11 @@
+/src/pricing/**                 @pricing-team @finance-owner @architecture-team
+/src/invoice/**                 @billing-team
+/src/refund/**                  @finance-owner @payments-team
+/src/reporting/**               @finance-compliance-team
+/src/controller/**              @checkout-team
+/src/batch/**                   @billing-team
+/api/**                         @api-owner
+/src/logging/**                 @security-team @sre-team
+/docs/runbooks/**               @sre-team @platform-team
+/src/tests/**                   @qa-team
+/CLAUDE.md                      @architecture-team

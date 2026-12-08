@@ -1,0 +1,17 @@
+openapi: 3.0.0
+info:
+  title: Cancellation API
+  version: 1.0.0
+
+components:
+  schemas:
+    CancellationReason:
+      type: string
+      enum:
+        - CUSTOMER_CHANGED_MIND
+        - DUPLICATE_ORDER
+        - PAYMENT_FAILED
+        - OUT_OF_STOCK
+
+# Approved plan: add CUSTOMER_REQUESTED.
+# Existing codes must not be removed without migration note and API approval.

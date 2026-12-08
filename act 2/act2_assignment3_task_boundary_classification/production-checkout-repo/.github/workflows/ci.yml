@@ -1,0 +1,16 @@
+name: CI
+
+on:
+  pull_request:
+
+jobs:
+  task-boundary-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run checkout tests
+        run: echo "Run tests"
+      - name: PII logging scan
+        run: echo "Scan logs for PII"
+      - name: Dependency scan
+        run: echo "Scan dependencies"

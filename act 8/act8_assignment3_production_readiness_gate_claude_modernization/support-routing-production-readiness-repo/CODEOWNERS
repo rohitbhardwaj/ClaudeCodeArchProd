@@ -1,0 +1,8 @@
+/src/routing/**        @support-platform-team @architecture-team @support-ops
+/src/policy/**         @support-platform-team @support-ops
+/src/tests/**          @qa-team @architecture-team
+/readiness/**          @architecture-team @sre-team
+/observability/**      @sre-team @support-ops
+/rollout/**            @sre-team @platform-team @support-ops
+/CLAUDE.md             @architecture-team
+/.github/workflows/**  @platform-team

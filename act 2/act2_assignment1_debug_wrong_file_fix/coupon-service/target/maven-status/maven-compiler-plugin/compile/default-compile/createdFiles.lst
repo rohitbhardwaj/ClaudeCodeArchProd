@@ -1,0 +1,6 @@
+com/acme/coupon/batch/InvoiceCheckoutJob.class
+com/acme/coupon/controller/MobileCheckoutController.class
+com/acme/coupon/controller/WebCheckoutController.class
+com/acme/coupon/domain/CouponPolicy.class
+com/acme/coupon/domain/Coupon.class
+com/acme/coupon/service/CheckoutService.class

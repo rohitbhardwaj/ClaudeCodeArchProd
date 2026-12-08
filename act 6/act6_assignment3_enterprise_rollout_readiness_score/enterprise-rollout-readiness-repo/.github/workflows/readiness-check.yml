@@ -1,0 +1,14 @@
+name: Readiness Check
+
+on:
+  pull_request:
+
+jobs:
+  readiness:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check baseline controls
+        run: echo "Check CLAUDE.md, PR template, CODEOWNERS, CI gates"
+      - name: Check rollout readiness scorecard
+        run: echo "Validate scorecard exists"

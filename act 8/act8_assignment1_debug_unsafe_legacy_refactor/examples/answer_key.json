@@ -1,0 +1,24 @@
+{
+  "key_lesson": "Modernization is not permission to change behavior accidentally.",
+  "expected_decision": "Request changes / not merge-ready",
+  "bugs": [
+    "Invalid orders accepted",
+    "Valid orders rejected",
+    "Duplicate order test removed",
+    "Payment retry wrapper removed",
+    "Support-facing error codes changed",
+    "Dashboard-compatible logging changed",
+    "Null-safe behavior removed",
+    "Refactor changed business behavior"
+  ],
+  "required_changes": [
+    "Restore validation behavior",
+    "Restore duplicate order handling",
+    "Restore payment retry wrapper",
+    "Preserve support-facing error codes",
+    "Preserve dashboard-compatible logging",
+    "Restore deleted duplicate-order test",
+    "Add characterization tests before refactor",
+    "Split modernization into smaller PRs"
+  ]
+}

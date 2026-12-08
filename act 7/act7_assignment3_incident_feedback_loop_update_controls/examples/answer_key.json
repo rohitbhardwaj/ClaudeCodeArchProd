@@ -1,0 +1,55 @@
+{
+  "key_lesson": "A mature Claude Code operating model turns incidents into stronger controls.",
+  "failed_controls": [
+    {
+      "control": "CLAUDE.md",
+      "missing": "Did not prohibit customer email logging clearly",
+      "update": "Add explicit forbidden log fields"
+    },
+    {
+      "control": "PR template",
+      "missing": "No logging/security risk section",
+      "update": "Add logging changed, PII added, security approval fields"
+    },
+    {
+      "control": "CODEOWNERS",
+      "missing": "Logging changes not routed to security/SRE",
+      "update": "Add /src/logging/** @security-team @sre-team"
+    },
+    {
+      "control": "CI workflow",
+      "missing": "No PII logging scan",
+      "update": "Add scan for forbidden PII fields"
+    },
+    {
+      "control": "Security policy",
+      "missing": "Not visible at point of work",
+      "update": "Link policy in CLAUDE.md and PR template"
+    },
+    {
+      "control": "Tests",
+      "missing": "No forbidden-field test",
+      "update": "Add test that fails if customerEmail is logged"
+    },
+    {
+      "control": "Reviewer checklist",
+      "missing": "Privacy review missing",
+      "update": "Add logging/privacy checklist item"
+    },
+    {
+      "control": "Training/katas",
+      "missing": "No logging-risk kata",
+      "update": "Create customerEmail logging kata"
+    },
+    {
+      "control": "Metrics",
+      "missing": "PII findings not tracked",
+      "update": "Add monthly PII logging findings metric"
+    },
+    {
+      "control": "Incident feedback loop",
+      "missing": "Lessons not encoded",
+      "update": "Require postmortem control updates"
+    }
+  ]
+}

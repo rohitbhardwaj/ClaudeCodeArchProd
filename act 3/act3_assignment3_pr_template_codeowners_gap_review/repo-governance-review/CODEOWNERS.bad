@@ -1,0 +1,14 @@
+# Bad CODEOWNERS
+
+/src/controller/**     @checkout-team
+/src/domain/**         @checkout-team
+/README.md             @docs-team
+
+# Missing:
+# API owner
+# QA owner
+# Security/logging owner
+# Platform owner for workflows
+# Architecture owner for domain policies
+# Runbook owner
+# CLAUDE.md owner

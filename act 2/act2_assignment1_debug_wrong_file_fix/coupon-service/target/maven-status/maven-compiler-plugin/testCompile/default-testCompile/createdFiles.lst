@@ -1,0 +1,4 @@
+com/acme/coupon/tests/WebCheckoutControllerTest.class
+com/acme/coupon/tests/InvoiceCheckoutJobTest.class
+com/acme/coupon/tests/MobileCheckoutTest.class
+com/acme/coupon/tests/CouponPolicyTest.class

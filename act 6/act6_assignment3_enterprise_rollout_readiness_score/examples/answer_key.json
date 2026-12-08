@@ -1,0 +1,84 @@
+{
+  "key_lesson": "Enterprise rollout should scale controls before it scales Claude Code usage.",
+  "rollout_decision": "Pilot with restrictions",
+  "scores": [
+    {
+      "area": "CLAUDE.md coverage",
+      "score": 2,
+      "evidence": "6 of 20 repos",
+      "gap": "Most repos missing guidance",
+      "recommendation": "Create baseline template"
+    },
+    {
+      "area": "Safe / Ask / Never policy",
+      "score": 1,
+      "evidence": "No formal policy",
+      "gap": "No authority model",
+      "recommendation": "Define enterprise policy"
+    },
+    {
+      "area": "CODEOWNERS coverage",
+      "score": 2,
+      "evidence": "Inconsistent",
+      "gap": "Risk owners missing",
+      "recommendation": "Standardize required owners"
+    },
+    {
+      "area": "PR template evidence",
+      "score": 2,
+      "evidence": "5 repos disclose Claude",
+      "gap": "Weak review evidence",
+      "recommendation": "Add AI sections"
+    },
+    {
+      "area": "CI/security gates",
+      "score": 2,
+      "evidence": "Limited scans",
+      "gap": "PII/dependency gaps",
+      "recommendation": "Add minimum gates"
+    },
+    {
+      "area": "Test expectations",
+      "score": 3,
+      "evidence": "Some teams have CI",
+      "gap": "Quality varies",
+      "recommendation": "Define test minimums"
+    },
+    {
+      "area": "Rollback process",
+      "score": 2,
+      "evidence": "SRE concern",
+      "gap": "Not consistent",
+      "recommendation": "Require rollback fields"
+    },
+    {
+      "area": "Training/katas",
+      "score": 1,
+      "evidence": "No common program",
+      "gap": "Inconsistent usage",
+      "recommendation": "Run Act 5 katas"
+    },
+    {
+      "area": "Metrics/adoption tracking",
+      "score": 1,
+      "evidence": "No metrics",
+      "gap": "Cannot prove value/safety",
+      "recommendation": "Add scorecard"
+    },
+    {
+      "area": "Incident feedback loop",
+      "score": 1,
+      "evidence": "Informal",
+      "gap": "Lessons not encoded",
+      "recommendation": "Monthly review loop"
+    }
+  ],
+  "restrictions": [
+    "Allow read-only analysis",
+    "Allow documentation updates",
+    "Allow additive tests",
+    "Allow small approved code changes in pilot repos only",
+    "Block autonomous production-impacting changes",
+    "Require CLAUDE.md, CODEOWNERS, PR template, CI gates, rollback evidence, and trained reviewers before scale"
+  ]
+}

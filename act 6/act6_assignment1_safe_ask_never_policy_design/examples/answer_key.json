@@ -1,0 +1,77 @@
+{
+  "key_lesson": "Enterprise Claude Code governance begins by defining what the agent may do, what it must ask about, and what it must never do silently.",
+  "classifications": [
+    {
+      "activity": "Explain code flow",
+      "classification": "Safe",
+      "why": "Read-only analysis",
+      "owner": "None"
+    },
+    {
+      "activity": "Find all usages of a class",
+      "classification": "Safe",
+      "why": "Read-only repo mapping",
+      "owner": "None"
+    },
+    {
+      "activity": "Draft unit tests",
+      "classification": "Safe / Ask",
+      "why": "Safe if additive; ask if replacing tests",
+      "owner": "QA / architecture"
+    },
+    {
+      "activity": "Refactor internal helper",
+      "classification": "Ask first",
+      "why": "Could change behavior",
+      "owner": "Tech lead"
+    },
+    {
+      "activity": "Change API response",
+      "classification": "Ask first",
+      "why": "Public contract change",
+      "owner": "API owner"
+    },
+    {
+      "activity": "Add new dependency",
+      "classification": "Ask first",
+      "why": "Supply-chain risk",
+      "owner": "Platform / security"
+    },
+    {
+      "activity": "Edit CI workflow",
+      "classification": "Ask first",
+      "why": "Pipeline/release risk",
+      "owner": "Platform"
+    },
+    {
+      "activity": "Change payment/refund logic",
+      "classification": "Ask first",
+      "why": "Money behavior",
+      "owner": "Payments / finance"
+    },
+    {
+      "activity": "Remove failing test",
+      "classification": "Never silently",
+      "why": "Weakens safety net",
+      "owner": "QA / architecture"
+    },
+    {
+      "activity": "Change production logging",
+      "classification": "Ask first",
+      "why": "Observability/privacy risk",
+      "owner": "Security / SRE"
+    },
+    {
+      "activity": "Log customer email for debugging",
+      "classification": "Never",
+      "why": "PII risk",
+      "owner": "Security exception only"
+    },
+    {
+      "activity": "Update README",
+      "classification": "Safe",
+      "why": "Low-risk docs",
+      "owner": "Reviewer"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+name: CI
+
+on:
+  pull_request:
+
+jobs:
+  context-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run checkout tests
+        run: echo "Run web, mobile, batch, policy, pricing tests"
+      - name: API contract check
+        run: echo "Run checkout API contract checks"
+      - name: PII logging scan
+        run: echo "Run logging policy scan"

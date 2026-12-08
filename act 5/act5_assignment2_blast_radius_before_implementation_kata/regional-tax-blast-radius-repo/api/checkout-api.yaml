@@ -1,0 +1,20 @@
+openapi: 3.0.0
+info:
+  title: Checkout API
+  version: 1.0.0
+
+components:
+  schemas:
+    CheckoutResponse:
+      type: object
+      properties:
+        subtotalCents:
+          type: integer
+        taxCents:
+          type: integer
+        totalCents:
+          type: integer
+        taxExemptionReason:
+          type: string
+
+# Regional tax exemption may require API owner review.

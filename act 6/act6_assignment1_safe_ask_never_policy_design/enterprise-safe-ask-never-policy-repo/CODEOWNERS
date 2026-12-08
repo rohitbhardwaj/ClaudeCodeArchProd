@@ -1,0 +1,8 @@
+/repos/checkout/**                  @checkout-team @architecture-team
+/repos/payment/**                   @payments-team @finance-owner @architecture-team
+/repos/customer-support/**          @support-platform-team @security-team
+/repos/internal-admin/**            @admin-platform-team @security-team
+/policies/**                        @architecture-team @platform-team @security-team
+/.github/workflows/**               @platform-team
+/.github/pull_request_template/**   @architecture-team @platform-team
+/CLAUDE.md                          @architecture-team

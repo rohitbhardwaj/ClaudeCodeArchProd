@@ -1,0 +1,16 @@
+name: CI
+
+on:
+  pull_request:
+
+jobs:
+  governance-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run tests
+        run: echo "Run happy, failure, edge-case tests"
+      - name: Unsafe logging scan
+        run: echo "Scan for customerEmail/paymentReference logging"
+      - name: Architecture boundary scan
+        run: echo "Check for business logic in controllers"

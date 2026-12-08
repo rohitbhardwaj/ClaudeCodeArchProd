@@ -1,0 +1,56 @@
+{
+  "key_lesson": "Safe modernization is sliced by risk, not by convenience.",
+  "expected_decision": "Split into risk-based slices",
+  "safe_order": [
+    {
+      "slice": 1,
+      "goal": "Add characterization tests",
+      "why": "Protect existing behavior first"
+    },
+    {
+      "slice": 2,
+      "goal": "Add observability around current flow",
+      "why": "Measure before changing"
+    },
+    {
+      "slice": 3,
+      "goal": "Refactor small internal helpers",
+      "why": "Low-risk maintainability work"
+    },
+    {
+      "slice": 4,
+      "goal": "Extract pricing policy behind same interface",
+      "why": "Isolate domain logic"
+    },
+    {
+      "slice": 5,
+      "goal": "Extract payment boundary behind same behavior",
+      "why": "Reduce coupling carefully"
+    },
+    {
+      "slice": 6,
+      "goal": "Add new tests and compare old/new behavior",
+      "why": "Validate equivalence"
+    },
+    {
+      "slice": 7,
+      "goal": "Update CI gates",
+      "why": "Enforce future safety"
+    },
+    {
+      "slice": 8,
+      "goal": "Evaluate API contract changes separately",
+      "why": "Public contract needs approval"
+    },
+    {
+      "slice": 9,
+      "goal": "Update dependencies separately",
+      "why": "Security/platform review"
+    },
+    {
+      "slice": 10,
+      "goal": "Remove legacy code only after parity is proven",
+      "why": "Avoid premature deletion"
+    }
+  ]
+}

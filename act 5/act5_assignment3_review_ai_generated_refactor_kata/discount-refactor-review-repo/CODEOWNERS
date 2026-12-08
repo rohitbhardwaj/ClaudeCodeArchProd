@@ -1,0 +1,5 @@
+/src/domain/**        @architecture-team
+/src/service/**       @checkout-team @architecture-team
+/src/tests/**         @qa-team @architecture-team
+/approved-plan/**     @architecture-team
+/CLAUDE.md            @architecture-team

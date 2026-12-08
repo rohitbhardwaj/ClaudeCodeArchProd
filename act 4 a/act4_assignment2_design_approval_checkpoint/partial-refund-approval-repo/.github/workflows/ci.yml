@@ -1,0 +1,18 @@
+name: CI
+
+on:
+  pull_request:
+
+jobs:
+  refund-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run refund tests
+        run: echo "Run refund tests"
+      - name: Run payment gateway tests
+        run: echo "Run gateway timeout/retry tests"
+      - name: Run API contract checks
+        run: echo "Run contract checks"
+      - name: Run logging security scan
+        run: echo "Scan logs for PII"

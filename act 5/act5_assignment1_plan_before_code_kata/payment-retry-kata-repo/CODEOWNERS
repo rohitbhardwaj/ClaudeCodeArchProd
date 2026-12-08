@@ -1,0 +1,6 @@
+/src/payment/**                    @payments-team @architecture-team
+/src/service/PaymentService.java   @payments-team @architecture-team
+/src/controller/**                 @checkout-team
+/src/tests/**                      @qa-team @architecture-team
+/docs/runbooks/**                  @sre-team @platform-team
+/CLAUDE.md                         @architecture-team

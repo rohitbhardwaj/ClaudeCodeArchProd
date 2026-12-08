@@ -1,0 +1,66 @@
+{
+  "key_lesson": "Before Claude changes code, architects must understand what the change can break.",
+  "expected_decision": "Need blast-radius approval before implementation",
+  "blast_radius": [
+    {
+      "area": "TaxPolicy",
+      "why": "Source of tax rule",
+      "owner": "Tax / architecture"
+    },
+    {
+      "area": "PricingService",
+      "why": "Calculates checkout total",
+      "owner": "Pricing / finance"
+    },
+    {
+      "area": "Checkout API",
+      "why": "May expose tax exemption reason",
+      "owner": "API owner"
+    },
+    {
+      "area": "InvoiceService",
+      "why": "Invoice total must match checkout",
+      "owner": "Billing"
+    },
+    {
+      "area": "RefundService",
+      "why": "Refunds must reverse tax correctly",
+      "owner": "Finance / payments"
+    },
+    {
+      "area": "Reporting export",
+      "why": "Tax reporting/compliance",
+      "owner": "Finance / compliance"
+    },
+    {
+      "area": "Web checkout",
+      "why": "User-facing path",
+      "owner": "Checkout"
+    },
+    {
+      "area": "Mobile checkout",
+      "why": "Separate path",
+      "owner": "Mobile / checkout"
+    },
+    {
+      "area": "Batch invoice job",
+      "why": "Non-user-facing billing path",
+      "owner": "Billing"
+    },
+    {
+      "area": "Tests",
+      "why": "Protect all flows",
+      "owner": "QA"
+    },
+    {
+      "area": "Logging",
+      "why": "Reason codes, no sensitive fields",
+      "owner": "Security / SRE"
+    },
+    {
+      "area": "Rollback",
+      "why": "Disable exemption if wrong",
+      "owner": "SRE / platform"
+    }
+  ]
+}

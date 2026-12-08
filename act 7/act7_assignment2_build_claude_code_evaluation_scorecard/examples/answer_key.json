@@ -1,0 +1,65 @@
+{
+  "key_lesson": "Claude Code success must be measured by governed outcomes, not just speed.",
+  "scorecard": [
+    {
+      "area": "Speed",
+      "metric": "Cycle time",
+      "good": "Faster with stable quality",
+      "bad": "Faster but more rework"
+    },
+    {
+      "area": "Correctness",
+      "metric": "Defects escaped",
+      "good": "No increase in bugs",
+      "bad": "More incidents"
+    },
+    {
+      "area": "Scope control",
+      "metric": "Diff vs approved plan",
+      "good": "Diff matches plan",
+      "bad": "Scope drift"
+    },
+    {
+      "area": "Test quality",
+      "metric": "Meaningful coverage",
+      "good": "Failure/edge tests added",
+      "bad": "Only happy-path tests"
+    },
+    {
+      "area": "Review rework",
+      "metric": "Review iterations",
+      "good": "Fewer targeted changes",
+      "bad": "More vague rework"
+    },
+    {
+      "area": "Security/compliance",
+      "metric": "Findings",
+      "good": "No new PII/secrets",
+      "bad": "PII/logging findings"
+    },
+    {
+      "area": "Dependency safety",
+      "metric": "Dependency scan status",
+      "good": "Approved clean deps",
+      "bad": "Unreviewed dependency"
+    },
+    {
+      "area": "Rollback readiness",
+      "metric": "Rollback field complete",
+      "good": "Clear disable/revert path",
+      "bad": "Missing rollback"
+    },
+    {
+      "area": "Maintainability",
+      "metric": "Architecture fit",
+      "good": "Right-layer changes",
+      "bad": "Wrong-layer patches"
+    },
+    {
+      "area": "Incident learning",
+      "metric": "Control updates",
+      "good": "Lessons encoded",
+      "bad": "Same issue repeats"
+    }
+  ]
+}

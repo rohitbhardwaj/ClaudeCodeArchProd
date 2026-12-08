@@ -1,0 +1,12 @@
+/CLAUDE.md                          @architecture-team
+/policies/**                        @architecture-team @platform-team @security-team
+/docs/architecture/**               @architecture-team
+/docs/security/**                   @security-team
+/docs/runbooks/**                   @sre-team @platform-team
+/docs/training/**                   @architecture-team @enablement-team
+/src/api/**                         @api-owner
+/src/payment/**                     @payments-team @finance-owner
+/src/logging/**                     @security-team @sre-team
+/src/tests/**                       @qa-team @architecture-team
+/.github/workflows/**              @platform-team
+/.github/pull_request_template/**   @architecture-team @platform-team

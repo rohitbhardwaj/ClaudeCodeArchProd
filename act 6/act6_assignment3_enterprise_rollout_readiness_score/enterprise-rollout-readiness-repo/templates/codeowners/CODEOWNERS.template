@@ -1,0 +1,7 @@
+/CLAUDE.md                    @architecture-team
+/src/api/**                   @api-owner
+/src/payment/**               @payments-team @finance-owner
+/src/logging/**               @security-team @sre-team
+/src/tests/**                 @qa-team @architecture-team
+/.github/workflows/**         @platform-team
+/docs/runbooks/**             @sre-team @platform-team

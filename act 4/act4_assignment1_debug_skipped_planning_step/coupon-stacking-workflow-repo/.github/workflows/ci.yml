@@ -1,0 +1,16 @@
+name: CI
+
+on:
+  pull_request:
+
+jobs:
+  workflow-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run pricing and refund tests
+        run: echo "Run pricing/refund tests"
+      - name: Run API contract tests
+        run: echo "Run API contract tests"
+      - name: Check rollback section
+        run: echo "Validate rollback evidence exists"

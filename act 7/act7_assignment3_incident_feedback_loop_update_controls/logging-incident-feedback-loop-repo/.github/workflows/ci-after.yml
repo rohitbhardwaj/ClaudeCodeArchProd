@@ -1,0 +1,16 @@
+name: CI After
+
+on:
+  pull_request:
+
+jobs:
+  pii-logging-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run unit tests
+        run: echo "Run tests"
+      - name: Scan for forbidden PII logging fields
+        run: |
+          echo "Fail if forbidden fields appear in production logging code"
+          ! grep -R "customerEmail\|paymentToken\|billingAddress\|accountNumber\|apiKey\|secret" src/logging

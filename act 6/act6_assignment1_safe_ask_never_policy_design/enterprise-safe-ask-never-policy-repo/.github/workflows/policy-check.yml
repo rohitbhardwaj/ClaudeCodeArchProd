@@ -1,0 +1,18 @@
+name: Policy Check
+
+on:
+  pull_request:
+
+jobs:
+  policy-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate Claude classification
+        run: echo "Check PR includes Safe/Ask/Never classification"
+      - name: Run dependency scan
+        run: echo "Run dependency scan"
+      - name: Run PII logging scan
+        run: echo "Scan for PII logging"
+      - name: Run test safety check
+        run: echo "Detect removed tests"

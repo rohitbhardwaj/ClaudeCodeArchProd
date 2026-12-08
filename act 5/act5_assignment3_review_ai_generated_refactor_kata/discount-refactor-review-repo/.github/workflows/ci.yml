@@ -1,0 +1,16 @@
+name: CI
+
+on:
+  pull_request:
+
+jobs:
+  refactor-safety-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run discount validation tests
+        run: echo "Run discount tests"
+      - name: Run edge-case characterization tests
+        run: echo "Run expired/null/enterprise eligibility tests"
+      - name: Check deleted tests
+        run: echo "Check test deletion risk"

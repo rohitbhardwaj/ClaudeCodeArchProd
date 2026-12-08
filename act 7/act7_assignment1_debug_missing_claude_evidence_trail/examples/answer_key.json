@@ -1,0 +1,56 @@
+{
+  "key_lesson": "Claude-assisted changes need an evidence trail that survives beyond the chat session.",
+  "expected_decision": "Weak PR record is not acceptable for production-impacting Claude-assisted changes",
+  "missing_evidence": [
+    {
+      "area": "Claude prompt/task summary",
+      "why": "Reconstruct instruction quality",
+      "fix": "Add required PR field"
+    },
+    {
+      "area": "Approved plan",
+      "why": "Verify approved scope",
+      "fix": "Link approved plan"
+    },
+    {
+      "area": "AI-touched files",
+      "why": "Understand blast radius",
+      "fix": "List files touched by Claude"
+    },
+    {
+      "area": "Human edits after Claude",
+      "why": "Separate AI output from human correction",
+      "fix": "Add human-edit summary"
+    },
+    {
+      "area": "Risk classification",
+      "why": "Determine review depth",
+      "fix": "Add risk category"
+    },
+    {
+      "area": "Test evidence",
+      "why": "Prove validation",
+      "fix": "Link tests and outputs"
+    },
+    {
+      "area": "Rollback owner",
+      "why": "Enable recovery",
+      "fix": "Name owner"
+    },
+    {
+      "area": "Reviewer notes",
+      "why": "Preserve risk reasoning",
+      "fix": "Require reviewer notes"
+    },
+    {
+      "area": "Incident traceability",
+      "why": "Connect PR to incident",
+      "fix": "Add incident link field"
+    },
+    {
+      "area": "Policy feedback",
+      "why": "Prevent recurrence",
+      "fix": "Update CLAUDE.md, PR template, tests, katas"
+    }
+  ]
+}

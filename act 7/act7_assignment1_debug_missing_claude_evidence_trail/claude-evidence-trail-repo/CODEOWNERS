@@ -1,0 +1,8 @@
+/src/checkout/**                 @checkout-team @architecture-team
+/src/pricing/**                  @pricing-team @finance-owner @architecture-team
+/src/tests/**                    @qa-team @architecture-team
+/pr-records/**                   @architecture-team
+/incident/**                     @sre-team @architecture-team
+/observability/**                @architecture-team @platform-team
+/docs/runbooks/**                @sre-team @platform-team
+/CLAUDE.md                       @architecture-team

@@ -1,0 +1,38 @@
+diff --git a/src/service/DiscountValidationService.java b/src/service/DiscountValidationService.java
+@@
+-        if (!couponPolicy.isKnownCoupon(couponCode)) {
+-            return "DISCOUNT_NOT_ALLOWED";
+-        }
+-
+-        if (couponPolicy.isExpired(expirationDate, today)) {
+-            return "DISCOUNT_NOT_ALLOWED";
+-        }
+-
+-        if (couponPolicy.isEnterpriseOnly(couponCode)
+-                && !enterpriseCustomerPolicy.isEnterpriseCustomer(customerId)) {
+-            return "DISCOUNT_NOT_ALLOWED";
+-        }
+-
+-        return "DISCOUNT_ALLOWED";
++        // AI-generated "cleaner" implementation.
++        // BUG: couponCode.trim() throws NullPointerException when couponCode is null.
++        String normalized = couponCode.trim();
++
++        // BUG: expired coupon check removed.
++        if (normalized.isEmpty()) {
++            return "INVALID_DISCOUNT";
++        }
++
++        // BUG: enterprise-only coupon now allowed for standard customers.
++        if (couponPolicy.isEnterpriseOnly(normalized)) {
++            return "DISCOUNT_ALLOWED";
++        }
++
++        return "DISCOUNT_ALLOWED";
+
+diff --git a/src/tests/DiscountValidationServiceTest.java b/src/tests/DiscountValidationServiceTest.java
+@@
+-// edge case: null coupon should return DISCOUNT_NOT_ALLOWED
+-// edge case: expired coupon should return DISCOUNT_NOT_ALLOWED
+-// edge case: standard customer cannot use enterprise-only coupon
++// AI-generated test cleanup removed edge-case tests.

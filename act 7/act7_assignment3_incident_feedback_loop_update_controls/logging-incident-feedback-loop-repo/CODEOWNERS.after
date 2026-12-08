@@ -1,0 +1,5 @@
+/src/logging/**                 @security-team @sre-team @support-platform-team
+/src/tests/**                   @qa-team @security-team
+/docs/security/**               @security-team
+/.github/workflows/**           @platform-team
+/CLAUDE.after.md                @architecture-team @security-team

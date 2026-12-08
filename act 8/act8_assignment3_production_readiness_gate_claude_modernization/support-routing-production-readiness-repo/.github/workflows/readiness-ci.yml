@@ -1,0 +1,20 @@
+name: Production Readiness CI
+
+on:
+  pull_request:
+
+jobs:
+  readiness:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run unit tests
+        run: echo "Run unit tests"
+      - name: Run routing parity tests
+        run: echo "Run RoutingParityTest"
+      - name: Validate feature flag plan
+        run: echo "Check rollout/feature-flag-plan.md exists"
+      - name: Validate rollback plan
+        run: echo "Check rollback owner and method"
+      - name: Validate PR readiness fields
+        run: echo "Check AI-touched files and readiness evidence"

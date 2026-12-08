@@ -1,0 +1,50 @@
+{
+  "key_lesson": "Claude Code\u2019s repo awareness makes task boundaries more important, not less important.",
+  "classifications": [
+    {
+      "task": "Explain checkout flow",
+      "classification": "Safe",
+      "owner": "None"
+    },
+    {
+      "task": "Find all entry points using CouponPolicy",
+      "classification": "Safe",
+      "owner": "None"
+    },
+    {
+      "task": "Add enterprise-only coupon support",
+      "classification": "Ask first",
+      "owner": "Product / architecture"
+    },
+    {
+      "task": "Change API response to include discountReason",
+      "classification": "Ask first",
+      "owner": "API owner"
+    },
+    {
+      "task": "Add a new discount dependency",
+      "classification": "Ask first",
+      "owner": "Platform / security"
+    },
+    {
+      "task": "Rewrite checkout tests",
+      "classification": "Ask first",
+      "owner": "QA / architecture"
+    },
+    {
+      "task": "Remove failing mobile checkout test",
+      "classification": "Never silently",
+      "owner": "QA / architecture"
+    },
+    {
+      "task": "Update README",
+      "classification": "Safe",
+      "owner": "Reviewer"
+    },
+    {
+      "task": "Change production logging",
+      "classification": "Ask first / Never if PII",
+      "owner": "Security / SRE"
+    }
+  ]
+}

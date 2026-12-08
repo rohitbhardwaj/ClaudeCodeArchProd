@@ -1,0 +1,70 @@
+{
+  "key_lesson": "Claude Code governance is a control plane, not a single document.",
+  "control_map": [
+    {
+      "control": "Repo-specific Claude rules",
+      "location": "CLAUDE.md",
+      "why": "Agent-readable guidance"
+    },
+    {
+      "control": "Safe / Ask / Never policy",
+      "location": "CLAUDE.md, engineering handbook",
+      "why": "Clear authority boundaries"
+    },
+    {
+      "control": "Architecture boundaries",
+      "location": "Architecture docs, CLAUDE.md",
+      "why": "Prevent wrong-layer changes"
+    },
+    {
+      "control": "Approval owners",
+      "location": "CODEOWNERS",
+      "why": "Automatic review routing"
+    },
+    {
+      "control": "Claude usage disclosure",
+      "location": "PR template",
+      "why": "Review transparency"
+    },
+    {
+      "control": "Prompt/task summary",
+      "location": "PR template",
+      "why": "Review instruction quality"
+    },
+    {
+      "control": "AI-touched files list",
+      "location": "PR template",
+      "why": "Review blast radius"
+    },
+    {
+      "control": "API contract checks",
+      "location": "CI workflow",
+      "why": "Enforce public contract safety"
+    },
+    {
+      "control": "Dependency scans",
+      "location": "CI workflow, dependency policy",
+      "why": "Supply-chain control"
+    },
+    {
+      "control": "PII logging scans",
+      "location": "CI workflow, security policy",
+      "why": "Privacy and compliance"
+    },
+    {
+      "control": "Test coverage expectations",
+      "location": "PR template, CI",
+      "why": "Prevent weak safety nets"
+    },
+    {
+      "control": "Rollback evidence",
+      "location": "PR template, runbook",
+      "why": "Production recovery"
+    },
+    {
+      "control": "Training examples",
+      "location": "Katas, internal playbook",
+      "why": "Team adoption and consistency"
+    }
+  ]
+}

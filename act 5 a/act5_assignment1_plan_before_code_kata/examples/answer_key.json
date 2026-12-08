@@ -1,0 +1,24 @@
+{
+  "key_lesson": "A kata starts by stopping the unsafe impulse to code first.",
+  "expected_decision": "Do not implement yet; request/approve a plan first",
+  "risks": [
+    "Retry without idempotency can duplicate payments",
+    "No retry limit can create infinite retry or gateway overload",
+    "Updating only web can create inconsistent checkout",
+    "Changing timeout codes causes error-code drift",
+    "Only happy retry tests are weak",
+    "Payments owner must approve",
+    "Rollback or feature flag is needed"
+  ],
+  "plan_must_include": [
+    "Current timeout behavior",
+    "Retry conditions and limits",
+    "Idempotency strategy",
+    "Web/mobile consistency",
+    "Error-code preservation",
+    "Failure-path tests",
+    "Duplicate-charge tests",
+    "Payments/architecture/QA owners",
+    "Rollback or feature flag"
+  ]
+}

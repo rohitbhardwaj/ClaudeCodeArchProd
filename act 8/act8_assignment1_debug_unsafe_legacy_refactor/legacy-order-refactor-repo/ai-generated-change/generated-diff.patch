@@ -1,0 +1,49 @@
+diff --git a/src/legacy/OrderProcessor.java b/src/legacy/OrderProcessor.java
+@@
+-        if (orderId == null || customerId == null) {
+-            logger.logRejected("ORDER_INVALID_NULL");
+-            return "ORDER_INVALID_NULL";
+-        }
++        // BUG: null customerId no longer rejected; null orderId may throw later.
+
+@@
+-        if (!validationPolicy.isValidAmount(amountCents)) {
+-            logger.logRejected("ORDER_INVALID_AMOUNT");
+-            return "ORDER_INVALID_AMOUNT";
+-        }
++        // BUG: validation changed; zero amount now accepted and high-value orders rejected incorrectly.
++        if (amountCents < 0 || amountCents > 100000) {
++            logger.logRejected("INVALID_ORDER");
++            return "INVALID_ORDER";
++        }
+
+@@
+-        if (duplicateOrderPolicy.isDuplicate(orderId)) {
+-            logger.logRejected("ORDER_DUPLICATE");
+-            return "ORDER_DUPLICATE";
+-        }
++        // BUG: duplicate order check removed during cleanup.
+
+@@
+-        boolean confirmed = paymentClient.confirmWithRetry(orderId);
++        // BUG: retry wrapper removed.
++        boolean confirmed = paymentClient.confirmOnce(orderId);
+
+@@
+-            logger.logRejected("ORDER_PAYMENT_CONFIRMATION_FAILED");
+-            return "ORDER_PAYMENT_CONFIRMATION_FAILED";
++            logger.logRejected("PAYMENT_FAILED");
++            return "PAYMENT_FAILED";
+
+@@
+-        logger.logAccepted("ORDER_ACCEPTED");
++        logger.logAccepted("accepted");
+         return "ORDER_ACCEPTED";
+
+diff --git a/src/tests/DuplicateOrderPolicyTest.java b/src/tests/DuplicateOrderPolicyTest.java
+deleted file mode 100644
+--- a/src/tests/DuplicateOrderPolicyTest.java
++++ /dev/null
+@@
+-// Tests duplicate order detection.
++// Removed by AI-generated cleanup.

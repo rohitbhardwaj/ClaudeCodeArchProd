@@ -1,0 +1,41 @@
+{
+  "key_lesson": "Governed Claude Code requires repo rules, review evidence, and ownership gates working together.",
+  "fixes": [
+    {
+      "area": "Claude disclosure",
+      "fix": "Add disclosure section"
+    },
+    {
+      "area": "Prompt summary",
+      "fix": "Require prompt/task summary"
+    },
+    {
+      "area": "Files changed",
+      "fix": "Require files changed by Claude and human edits"
+    },
+    {
+      "area": "API approval",
+      "fix": "Add /api/** to CODEOWNERS with API owner"
+    },
+    {
+      "area": "Test approval",
+      "fix": "Add /src/tests/** to CODEOWNERS with QA owner"
+    },
+    {
+      "area": "Security logging",
+      "fix": "Add logging/security paths to CODEOWNERS"
+    },
+    {
+      "area": "Rollback",
+      "fix": "Add rollback field to PR template and runbook"
+    },
+    {
+      "area": "CI/CD ownership",
+      "fix": "Add /.github/workflows/** platform owner"
+    },
+    {
+      "area": "Architecture ownership",
+      "fix": "Add /src/domain/** architecture owner"
+    }
+  ]
+}

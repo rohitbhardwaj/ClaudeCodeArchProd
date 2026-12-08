@@ -1,0 +1,20 @@
+name: Minimum Claude Code Gates
+
+on:
+  pull_request:
+
+jobs:
+  gates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate PR evidence
+        run: echo "Check Claude disclosure and risk fields"
+      - name: Dependency scan
+        run: echo "Run dependency scan"
+      - name: PII logging scan
+        run: echo "Run PII logging scan"
+      - name: API contract checks
+        run: echo "Run API contract checks"
+      - name: Test safety check
+        run: echo "Detect deleted tests"

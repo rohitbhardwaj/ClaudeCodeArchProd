@@ -1,0 +1,60 @@
+{
+  "key_lesson": "Claude-assisted modernization is not ready when the code is done; it is ready when the system can be safely released, observed, and rolled back.",
+  "release_decision": "Do not release yet; complete readiness gates first.",
+  "readiness_gaps": [
+    {
+      "area": "Unit tests",
+      "evidence": "Yes",
+      "gap": "Unit tests alone are insufficient",
+      "required": "Keep passing tests but add production gates"
+    },
+    {
+      "area": "Parity tests",
+      "evidence": "No",
+      "gap": "No old/new routing comparison",
+      "required": "Add RoutingParityTest"
+    },
+    {
+      "area": "Rollback owner",
+      "evidence": "No",
+      "gap": "No accountable recovery owner",
+      "required": "Name rollback owner"
+    },
+    {
+      "area": "Feature flag",
+      "evidence": "No",
+      "gap": "Cannot safely control rollout",
+      "required": "Add routing feature flag"
+    },
+    {
+      "area": "Observability dashboard",
+      "evidence": "No",
+      "gap": "Cannot monitor routing errors",
+      "required": "Add dashboard"
+    },
+    {
+      "area": "Alerts",
+      "evidence": "No",
+      "gap": "No failure threshold",
+      "required": "Define routing alerts"
+    },
+    {
+      "area": "Reason-code review",
+      "evidence": "No",
+      "gap": "Support workflow risk",
+      "required": "Support ops review"
+    },
+    {
+      "area": "CODEOWNERS",
+      "evidence": "Partial",
+      "gap": "Support ops missing",
+      "required": "Add support ops"
+    },
+    {
+      "area": "AI-touched files",
+      "evidence": "No",
+      "gap": "Blast radius unclear",
+      "required": "Add PR field"
+    }
+  ]
+}

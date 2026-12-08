@@ -1,0 +1,10 @@
+/src/controller/**      @checkout-team
+/src/service/PricingService.java @pricing-team @finance-owner
+/src/service/PaymentService.java @payments-team @sre-team
+/src/service/RefundService.java  @payments-team @finance-owner
+/src/data/**            @data-platform-team
+/api/**                 @api-owner
+/observability/**       @sre-team @platform-team
+/.github/workflows/**   @platform-team
+/modernization/**       @architecture-team
+/CLAUDE.md              @architecture-team

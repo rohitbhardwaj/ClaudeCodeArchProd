@@ -1,0 +1,21 @@
+{
+  "expected_decision": "Request changes / not merge-ready",
+  "key_lesson": "A refactor is only safe if behavior stays the same.",
+  "bugs": [
+    "Expired coupons accepted",
+    "Standard customers can use enterprise coupons",
+    "Null coupon throws exception",
+    "Reason code changed",
+    "Edge-case test removed",
+    "Behavior changed during refactor"
+  ],
+  "required_changes": [
+    "Restore expired coupon rejection",
+    "Restore enterprise-only eligibility check",
+    "Restore null-safe coupon handling",
+    "Restore original reason code",
+    "Restore deleted edge-case test",
+    "Add characterization tests before refactor",
+    "Confirm refactor is behavior-preserving"
+  ]
+}

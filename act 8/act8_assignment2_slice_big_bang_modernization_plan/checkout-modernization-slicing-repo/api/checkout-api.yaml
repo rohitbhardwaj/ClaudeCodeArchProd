@@ -1,0 +1,11 @@
+openapi: 3.0.0
+info:
+  title: Checkout API
+  version: 1.0.0
+
+paths:
+  /checkout:
+    post:
+      summary: Checkout order
+
+# API changes must be handled separately with API owner review.
